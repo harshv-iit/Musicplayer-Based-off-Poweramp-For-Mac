@@ -6,6 +6,34 @@
 
 ---
 
+## Download
+
+Download the latest compiled `.dmg` from the [Releases](https://github.com/harshv-iit/Musicplayer-Based-off-Poweramp-For-Mac/releases/latest) page, drag **PowerampMac** into **Applications**, and launch it.
+
+*(Since the app isn't notarized with a paid Apple Developer ID, go to **System Settings → Privacy & Security → Open Anyway** on first launch, or run `xattr -cr /Applications/PowerampMac.app`.)*
+
+---
+
+## Screenshots
+
+| Now Playing & Albums Library | 32-Band Parametric EQ & Tone Console |
+| :---: | :---: |
+| ![Now Playing and Albums Library](screenshots/now-playing.png) | ![Parametric EQ Console](screenshots/dsp-eq.png) |
+
+| Stereo Width, Balance & Master Volume | Dattorro Plate Reverb |
+| :---: | :---: |
+| ![Stereo Width Control](screenshots/dsp-stereo.png) | ![Dattorro Plate Reverb](screenshots/dsp-reverb.png) |
+
+| Audio & Playback Settings (Output Profiles & DAC) | Synced Lyrics |
+| :---: | :---: |
+| ![Audio & Playback Settings](screenshots/settings-profiles.png) | ![Synced Lyrics View](screenshots/lyrics-view.png) |
+
+| Adaptive Loudness (ISO 226:2023) | Fade, Crossfade & Gapless |
+| :---: | :---: |
+| ![ISO 226:2023 Adaptive Loudness](screenshots/settings-iso226.png) | ![Fade, Crossfade & Gapless](screenshots/settings-transitions.png) |
+
+---
+
 ## Highlights
 
 - **Zero External Dependencies** — Built exclusively with Swift and Apple system frameworks (50 Swift files, ~33,200 lines of code including 65 unit tests).
@@ -277,3 +305,9 @@ The app target is configured with:
 
 ### Running Tests
 Press `⌘U` in Xcode to execute the test suite (`PowerampMacTests` — 65 `@Test` cases covering the DSP kernels, audio parsers, ReplayGain, metadata editing, and transition logic, plus `PowerampMacUITests`).
+
+---
+
+## License
+
+Released under the [MIT License](LICENSE). Copyright © 2026 Harshvardhan Banerjee.
